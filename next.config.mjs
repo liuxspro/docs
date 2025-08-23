@@ -7,7 +7,10 @@ const config = {
   reactStrictMode: true,
   images: {
     // 允许的外部图像域名
-    remotePatterns: [new URL("https://image.liuxs.pro/**")],
+    remotePatterns: [
+      new URL("https://image.liuxs.pro/**"),
+      new URL("https://img.shields.io/**"),
+    ],
   },
 };
 
